@@ -73,3 +73,35 @@
  ![](../../images/clashbox/9.jpg)
 
 
+
+
+###  后台运行开启，以及核心 选择
+
+
+
+点击右上角 设置小图标
+
+
+
+ ![](../../images/clashbox/core1.jpg)
+
+
+
+
+内核心  选择
+
+
+
+
+ ![](../../images/clashbox/core1.jpg)
+
+
+
+
+ 后台运行选择  
+
+一般选择模拟定位，而且要开启 定位权限，这样不会被鸿蒙系统杀死。
+
+
+
+ ![](../../images/clashbox/dingwei1.jpg)
