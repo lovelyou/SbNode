@@ -72,9 +72,9 @@ Hiddify [安卓/IOS苹果使用教程](doc/Hiddify/hiddify_ios.md)
 shadowrocket [IOS苹果iphone/ipad 使用教程](doc/shadowrocket/ios_shadowrocket.md)
 
 
-####  华为鸿蒙5.0，6.0系统  ClashBOX
+####  华为鸿蒙5.0以上系统  ClashBOX
 
-[鸿蒙Next5.0，6.0 clashbox 教程【需要动手能力】](doc/clashbox/clashbox.md)
+[鸿蒙Next5.0以上系统clashbox 教程【需要动手能力】](doc/clashbox/clashbox.md)
 
 
 ####  其它可用软件
