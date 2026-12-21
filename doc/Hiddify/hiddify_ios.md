@@ -8,10 +8,15 @@
 
 软件下载 ：
 
+
+
+安卓版本为6.1.1  本站提供软件更新时间为2026年12月21日
 安卓手机请下载1：[https://file.sbno.de/hiddify-app/Hiddify-Android-universal.apk](https://file.sbno.de/hiddify-app/Hiddify-Android-universal.apk)
 
+安卓手机官方下载地址：[(https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-Android-universal.apk](https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-Android-universal.apk)
 
-安卓 下载地址2：[(https://doc.sbno.de/soft/hiddify/Hiddify-Android-universal.apk](https://doc.sbno.de/soft/hiddify/Hiddify-Android-universal.apk)
+
+()
 
 
 苹果手机请下载：[https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532?platform=iphone](https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532?platform=iphone)
