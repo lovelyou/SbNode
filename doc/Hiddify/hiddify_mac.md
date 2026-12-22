@@ -5,9 +5,11 @@
 
 ### 下载软件
 
-Mac下载1 ：https://doc.sbno.de/soft/hiddify/v4.0.4/Hiddify-MacOS.dmg
+Mac官方下载 ：https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-MacOS.dmg
 
-Mac下载2 https://github.com/hiddify/hiddify-app/releases/latest/download/Hiddify-MacOS.dmg
+
+mac 本站  https://file.sbno.de/hiddify-app/Hiddify-MacOS.dmg
+
 
 
 
