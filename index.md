@@ -24,7 +24,7 @@
 
 <br />
 
-4,苹果  shadowrocket 体验更好  不想付费的用 hiddify和 singbox
+4,苹果  免付费的用 hiddify    付费用 shadowrocket   
 
 
 </font>
