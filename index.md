@@ -56,25 +56,14 @@ Hiddify [mac使用教程](doc/Hiddify/hiddify_mac.md)
 Hiddify [安卓/IOS苹果使用教程](doc/Hiddify/hiddify_ios.md)
 
 
-
-#### nekobox 安卓 端教程
-
-[nekobox 仅安卓 端教程](doc/nekobox/nekobox.md/)
-
-
-#### Sing-box 安卓/苹果 移动端教程
-
-[Sing-box  IOS苹果 iphone/ipad 使用教程](doc/sing_box/sing_box_ios.md)
-
-
 ####  shadowrocket  小火箭 苹果ios系统
 
 shadowrocket [IOS苹果iphone/ipad 使用教程](doc/shadowrocket/ios_shadowrocket.md)
 
 
-####  华为鸿蒙5.0以上系统  ClashBOX
+####  华为鸿蒙5.0以上系统  ClashBOX  【 不建议使用华为手机，教程不在提供】
 
-[鸿蒙Next5.0以上系统clashbox 教程【需要动手能力】](doc/clashbox/clashbox.md)
+
 
 
 ####  其它可用软件
