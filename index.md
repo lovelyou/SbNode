@@ -64,6 +64,7 @@ shadowrocket [IOS苹果iphone/ipad 使用教程](doc/shadowrocket/ios_shadowrock
 ####  华为鸿蒙5.0以上系统  ClashBOX  【 不建议使用华为手机，教程不在提供】
 
 
+为了安全考虑，避免被上报，不在提供华为手机教程。
 
 
 ####  其它可用软件
