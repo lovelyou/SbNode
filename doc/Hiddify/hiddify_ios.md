@@ -11,7 +11,7 @@
 
 
 安卓版本为6.1.1  本站提供软件更新时间为2026年12月21日
-安卓手机请下载1：[https://file.sbno.de/hiddify-app/Hiddify-Android-universal.apk](https://file.sbno.de/hiddify-app/Hiddify-Android-universal.apk)
+安卓手机请下载1：[https://file.sbno.de/hiddify-app/v5.9.15/Hiddify-Android-universal.apk](https://file.sbno.de/hiddify-app/v5.9.15/Hiddify-Android-universal.apk)
 
 安卓手机官方下载地址：[(https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-Android-universal.apk](https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-Android-universal.apk)
 

@@ -8,7 +8,7 @@
 Mac官方下载 ：https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-MacOS.dmg
 
 
-mac 本站  https://file.sbno.de/hiddify-app/Hiddify-MacOS.dmg
+mac 本站  https://file.sbno.de/hiddify-app/v5.9.15/Hiddify-MacOS.dmg
 
 
 

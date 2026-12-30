@@ -6,18 +6,16 @@
 
 本站提供软件更新时间为2026年12月21日
 
-windows下载：[https://file.sbno.de/hiddify-app/Hiddify-Windows-Portable-x64.zip](https://file.sbno.de/hiddify-app/Hiddify-Windows-Portable-x64.zip)
+windows下载：[https://file.sbno.de/hiddify-app/v5.9.15/Hiddify-Windows-Portable-x64.zip](https://file.sbno.de/hiddify-app/v5.9.15/Hiddify-Windows-Portable-x64.zip)
 
 
-windows官方下载：[https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-Windows-Portable-x64.zip](https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-Windows-Portable-x64.zip)
+windows官方下载：[https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Portable-x64.zip](https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Portable-x64.zip)
 
-linux   国产deepin/UOS   ubuntu/debian下载：   https://doc.sbno.de/soft/hiddify/Hiddify-Debian-x64.deb
-
-linux   国产腾讯opencloudos  centos 红帽系下载: https://doc.sbno.de/soft/hiddify/Hiddify-rpm-x64.rpm
+linux   bash <(curl -fsSL https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/install.sh)
 
 
-Mac官方下载 ：https://github.com/hiddify/hiddify-app/releases/download/v6.1.1/Hiddify-MacOS.dmg
-mac 本站  https://file.sbno.de/hiddify-app/Hiddify-MacOS.dmg
+
+
 
 windows教程开始：
 
